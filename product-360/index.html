@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARCO M6 · QiaoKit 360°</title>
+<style>
+  body { margin:0; min-height:100svh; display:grid; place-items:center; background:#f6f5f2; color:#262422; font:14px system-ui }
+  main { width:min(100%, 860px, 108vh) }
+  header,footer { display:flex; justify-content:space-between; align-items:center; padding:18px; gap:14px; flex-wrap:wrap }
+  a { color:inherit; text-underline-offset:4px }
+</style>
+<main>
+  <header><b>QiaoKit / Product 360°</b><span>Drag or use the arrow keys</span></header>
+  <qiao-spin src="./camera-views.webp" columns="6" rows="6" label="ARCO M6" autoplay="true"></qiao-spin>
+  <footer>
+    <a href="https://qiaokit.com/video-to-360/">Create a spin from video</a>
+    <a href="https://qiaokit.com/effects/studio-audio/">Open the product studio</a>
+  </footer>
+</main>
+<script src="./player.js"></script>
+</html>
