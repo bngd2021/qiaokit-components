@@ -10,8 +10,8 @@ Open any index.html offline. For React, copy its Component.jsx into a client pro
 
 | Preview | Component | Customize |
 | --- | --- | --- |
-| [<img src="./border-flow/preview.png" width="215" alt="Border Flow">](./border-flow/) | [Border Flow](./border-flow/README.md)<br>Animated border button | [Studio](https://qiaokit.com/effects/border-flow/) |
-| [<img src="./tidal-grid/preview.png" width="215" alt="Tidal Grid">](./tidal-grid/) | [Tidal Grid](./tidal-grid/README.md)<br>Particle wave background | [Studio](https://qiaokit.com/effects/tidal-grid/) |
-| [<img src="./solar-stack/preview.png" width="215" alt="Solar Stack">](./solar-stack/) | [Solar Stack](./solar-stack/README.md)<br>Solar panel exploded view | [Studio](https://qiaokit.com/effects/solar-stack/) |
-| [<img src="./coffee-bundle/preview.png" width="215" alt="Coffee Bundle">](./coffee-bundle/) | [Coffee Bundle](./coffee-bundle/README.md)<br>Coffee bundle selector | [Studio](https://qiaokit.com/effects/coffee-bundle/) |
-| [<img src="./quote-builder/preview.png" width="215" alt="Quote Builder">](./quote-builder/) | [Quote Builder](./quote-builder/README.md)<br>Packaging quote builder | [Studio](https://qiaokit.com/effects/quote-builder/) |
+| [<img src="./border-flow/preview.png" width="215" alt="Border Flow">](https://qiaokit.com/effects/border-flow/) | [Border Flow](./border-flow/README.md)<br>Animated border button | [Live demo](https://qiaokit.com/effects/border-flow/) · [中文](https://qiaokit.com/zh-cn/effects/border-flow/) |
+| [<img src="./foil-studio/preview.png" width="215" alt="Foil Studio">](https://qiaokit.com/effects/foil-studio/) | [Foil Studio](./foil-studio/README.md)<br>Foil business card mockup | [Live demo](https://qiaokit.com/effects/foil-studio/) · [中文](https://qiaokit.com/zh-cn/effects/foil-studio/) |
+| [<img src="./vinyl-editions/preview.png" width="215" alt="Vinyl Editions">](https://qiaokit.com/effects/vinyl-editions/) | [Vinyl Editions](./vinyl-editions/README.md)<br>Vinyl record color selector | [Live demo](https://qiaokit.com/effects/vinyl-editions/) · [中文](https://qiaokit.com/zh-cn/effects/vinyl-editions/) |
+| [<img src="./spine-proof/preview.png" width="215" alt="Spine Proof">](https://qiaokit.com/effects/spine-proof/) | [Spine Proof](./spine-proof/README.md)<br>Paperback spine width calculator | [Live demo](https://qiaokit.com/effects/spine-proof/) · [中文](https://qiaokit.com/zh-cn/effects/spine-proof/) |
+| [<img src="./seat-plan/preview.png" width="215" alt="Seat Plan">](https://qiaokit.com/effects/seat-plan/) | [Seat Plan](./seat-plan/README.md)<br>Interactive theater seat map | [Live demo](https://qiaokit.com/effects/seat-plan/) · [中文](https://qiaokit.com/zh-cn/effects/seat-plan/) |

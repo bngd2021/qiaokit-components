@@ -8,10 +8,10 @@
 
 - [询盘按钮流光](https://qiaokit.com/zh-cn/effects/border-flow/) · [代码](./border-flow/)
 
-- [首页粒子波浪](https://qiaokit.com/zh-cn/effects/tidal-grid/) · [代码](./tidal-grid/)
+- [烫金名片打样](https://qiaokit.com/zh-cn/effects/foil-studio/) · [代码](./foil-studio/)
 
-- [光伏组件分层拆解](https://qiaokit.com/zh-cn/effects/solar-stack/) · [代码](./solar-stack/)
+- [黑胶唱片版本选择](https://qiaokit.com/zh-cn/effects/vinyl-editions/) · [代码](./vinyl-editions/)
 
-- [咖啡组合装选购](https://qiaokit.com/zh-cn/effects/coffee-bundle/) · [代码](./coffee-bundle/)
+- [平装书书脊估算](https://qiaokit.com/zh-cn/effects/spine-proof/) · [代码](./spine-proof/)
 
-- [定制包装询价](https://qiaokit.com/zh-cn/effects/quote-builder/) · [代码](./quote-builder/)
+- [剧场选座估价](https://qiaokit.com/zh-cn/effects/seat-plan/) · [代码](./seat-plan/)
