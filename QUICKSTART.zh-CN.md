@@ -1,10 +1,12 @@
 # QiaoKit 快速上手
 
-本仓库暂未采用开源许可证。复用或分发代码前，请先联系维护者取得许可。
+仅 [360° 商品播放器](./product-360/) 目录采用 [MIT 许可证](./product-360/LICENSE)。复用或分发其他组件前，请先联系维护者取得许可。
 
-打开组件目录里的 index.html 可离线试用。React 项目可复制同目录的 Component.jsx 并用默认导入。
+打开组件目录里的 index.html 可离线试用。播放器请按 [React 示例](./product-360/#react) 接入，其他组件可复制同目录的 Component.jsx 并用默认导入。
 
 点击下方组件进入中文工作台，改好参数后下载对应格式。工作台修改不会自动写回仓库。
+
+- [360° 商品播放器](./product-360/) · [相机演示与视频转 360°](https://qiaokit.com/zh-cn/video-to-360/) · [商品交互工作台](https://qiaokit.com/zh-cn/effects/studio-audio/)
 
 - [询盘按钮流光](https://qiaokit.com/zh-cn/effects/border-flow/) · [代码](./border-flow/)
 
