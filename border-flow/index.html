@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Border Flow</title><body style="background:#edf2f5;display:grid;place-items:center;margin:0;min-height:100dvh"><style>
+@property --qk-angle{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes qk-turn{to{--qk-angle:360deg}}
+.qk-flow{position:relative;box-sizing:border-box;text-decoration:none;white-space:pre-wrap;overflow-wrap:anywhere;text-align:center;isolation:isolate;display:grid;place-items:center;border-radius:999px;width:fit-content;min-width:min(190px,95%);max-width:95%;min-height:56px;padding:10px 20px;font:600 16px Arial;background:white;color:#0b2d3a;box-shadow:0 12px 25px #0f2a3421,0 3px 8px #0f2a340d;transition:transform .22s ease,box-shadow .22s ease}
+.qk-flow:hover{transform:translateY(-3px);box-shadow:0 14px 28px #0f2a342d}
+.qk-flow:active{transform:scale(.96)}
+.qk-flow:focus-visible{outline:3px solid var(--qk-light,#ff792c);outline-offset:4px}
+.qk-flow::before,.qk-flow::after{content:"";animation:qk-turn var(--cycle,3.15s) linear infinite;position:absolute;inset:0;padding:1.65px;border-radius:inherit;pointer-events:none;background:conic-gradient(from var(--qk-angle),transparent 245deg,color-mix(in srgb,var(--qk-light,#ff792c) 10%,transparent) 262deg,color-mix(in srgb,var(--qk-light,#ff792c) 34%,transparent) 296deg,color-mix(in srgb,var(--qk-light,#ff792c) 74%,transparent) 329deg,var(--qk-light,#ff792c) 341deg 349deg,transparent 360deg);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude}
+.qk-flow::after{inset:-2px;padding:4px;filter:blur(4.2px);opacity:.55;z-index:-1}
+
+@media(prefers-reduced-motion:reduce){.qk-flow::before,.qk-flow::after{animation:none}}
+
+</style>
+<a class="qk-flow" href="#" style="--qk-light:#ff792c;--cycle:3.150s">Get a Quote</a></body></html>
